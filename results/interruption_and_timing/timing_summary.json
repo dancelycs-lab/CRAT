@@ -1,0 +1,110 @@
+[
+  {
+    "regime": "count",
+    "strategy": "constraint_directed",
+    "median_ms": 3.0077400151640177,
+    "p95_ms": 8.232434967067093,
+    "max_ms": 8.275337982922792,
+    "mean_intervention": 0.17325,
+    "mean_sensitivity_ms": 0.00013446551747620106
+  },
+  {
+    "regime": "count",
+    "strategy": "global_transport",
+    "median_ms": 3.2151539344340563,
+    "p95_ms": 8.41722481418401,
+    "max_ms": 8.500105002894998,
+    "mean_intervention": 0.16376178487673043,
+    "mean_sensitivity_ms": 0.14054662024136633
+  },
+  {
+    "regime": "count",
+    "strategy": "certificate_transport",
+    "median_ms": 3.283773548901081,
+    "p95_ms": 8.438579621724784,
+    "max_ms": 8.57468694448471,
+    "mean_intervention": 0.1565957856224704,
+    "mean_sensitivity_ms": 0.13995453191455454
+  },
+  {
+    "regime": "10ms",
+    "strategy": "constraint_directed",
+    "median_ms": 2.995985560119152,
+    "p95_ms": 10.318312817253172,
+    "max_ms": 10.519298957660794,
+    "mean_intervention": 0.17325,
+    "mean_sensitivity_ms": 0.00013234675861895084
+  },
+  {
+    "regime": "10ms",
+    "strategy": "global_transport",
+    "median_ms": 3.2167824683710933,
+    "p95_ms": 10.46269197249785,
+    "max_ms": 10.503884172067046,
+    "mean_intervention": 0.16376178487673043,
+    "mean_sensitivity_ms": 0.14013929176144302
+  },
+  {
+    "regime": "10ms",
+    "strategy": "certificate_transport",
+    "median_ms": 3.2638850389048457,
+    "p95_ms": 10.475681337993592,
+    "max_ms": 10.520799085497856,
+    "mean_intervention": 0.1565957856224704,
+    "mean_sensitivity_ms": 0.1400280772941187
+  },
+  {
+    "regime": "30ms",
+    "strategy": "constraint_directed",
+    "median_ms": 2.9944214038550854,
+    "p95_ms": 30.40451903361827,
+    "max_ms": 30.556490179151297,
+    "mean_intervention": 0.17325,
+    "mean_sensitivity_ms": 0.00013179960660636425
+  },
+  {
+    "regime": "30ms",
+    "strategy": "global_transport",
+    "median_ms": 3.210597555153072,
+    "p95_ms": 30.43425183277577,
+    "max_ms": 30.578855890780687,
+    "mean_intervention": 0.16376178487673043,
+    "mean_sensitivity_ms": 0.14015629421919584
+  },
+  {
+    "regime": "30ms",
+    "strategy": "certificate_transport",
+    "median_ms": 3.2689429353922606,
+    "p95_ms": 30.355410755146295,
+    "max_ms": 30.488996068015695,
+    "mean_intervention": 0.1565957856224704,
+    "mean_sensitivity_ms": 0.1400818524416536
+  },
+  {
+    "regime": "60ms",
+    "strategy": "constraint_directed",
+    "median_ms": 2.9967071022838354,
+    "p95_ms": 60.42867561336607,
+    "max_ms": 60.641292948275805,
+    "mean_intervention": 0.17325,
+    "mean_sensitivity_ms": 0.00013317912817001343
+  },
+  {
+    "regime": "60ms",
+    "strategy": "global_transport",
+    "median_ms": 3.2119640382006764,
+    "p95_ms": 60.382982809096575,
+    "max_ms": 60.63398299738765,
+    "mean_intervention": 0.16376178487673043,
+    "mean_sensitivity_ms": 0.14039557718206197
+  },
+  {
+    "regime": "60ms",
+    "strategy": "certificate_transport",
+    "median_ms": 3.2689383951947093,
+    "p95_ms": 60.45485477661714,
+    "max_ms": 60.656005050987005,
+    "mean_intervention": 0.1565957856224704,
+    "mean_sensitivity_ms": 0.1403906411724165
+  }
+]
